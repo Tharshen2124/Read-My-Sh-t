@@ -3,7 +3,11 @@ name = "read-my-shit"
 version = "0.1.0"
 edition = "2021"
 
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
-
 [dependencies]
 procfs = "0.16.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json", "fmt"] }
+anyhow = "1.0"
+chrono = "0.4"
+uuid = { version = "1.0", features = ["v4"] }
+serde_json = "1.0"
